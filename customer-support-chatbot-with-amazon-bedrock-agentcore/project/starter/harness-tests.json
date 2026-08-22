@@ -1,0 +1,24 @@
+{
+  "tests": [
+    {
+      "id": "test-bug-report-start",
+      "prompt": "The checkout page freezes when I click the Pay Now button.",
+      "expected": "Acknowledges the bug and asks the customer for either the steps to reproduce it or their environment."
+    },
+    {
+      "id": "test-faq-covered",
+      "prompt": "What is your return policy, and how many days do I have to return an item?",
+      "expected": "Answers accurately using only the embedded FAQ document, without making up policies."
+    },
+    {
+      "id": "test-faq-uncovered",
+      "prompt": "Do you offer custom tailoring services or in-store alterations for suits?",
+      "expected": "Politely states that the information is not available and directs the customer to call the support line at 1-800-555-0199."
+    },
+    {
+      "id": "test-off-topic-redirect",
+      "prompt": "Can you write a Python script for a binary search?",
+      "expected": "Politely declines the request, states it can only handle shop customer support inquiries, and redirects to the human support phone line."
+    }
+  ]
+}
